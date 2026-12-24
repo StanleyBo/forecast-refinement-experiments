@@ -1,0 +1,25 @@
+Paired-intent junction: exactly two reads before unrestricted action selection.
+Freeze the existing simulator, 0.90 cue reliability, costs, and response models.
+Compare a fixed pair and a context-dependent pair, both chosen from all 36.
+Both arms use the very same trained action head, observation representation,
+offline calibration scenes and regret table. The selector must commit to
+both cells from the visible pre-read state. Both cue outcomes are integrated
+at their designed probabilities. All test pairs are chosen without cue or labels.
+
+For each fit use 1,800 independent geometries for the common action head,
+augmented with four uniformly drawn pairs per geometry and both cue outputs.
+Use 900 separate calibration geometries to evaluate this head for all pairs.
+Fixed takes the pair of minimum average calibration regret. Adaptive fits the
+existing Extra Trees model to within-scene centered pair losses and takes the
+predicted minimum. Fix all model parameters to the existing model(71).
+
+Replicate in two disjoint seed ranges, E=9310000 and F=9410000.
+Fit k=0..3 uses six training blocks starting at offset 20*k and three
+calibration blocks starting at offset 20*k+10. Ten test blocks start at
+offset 1000 per replication (300 geometries per block).
+Primary endpoint is adaptive minus fixed average regret. Resample the four
+fits and 3,000 test geometries as crossed clusters in each replication;
+report 97.5% percentile intervals, adjusting for the two comparisons. Also
+report choices that differ and action changes. No environment or learner
+changes conditional on the result. This selector is trained for the reader;
+it is a follow-up method and is distinct from the original H.

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "Which Forecasts Should an Agent Refine? Value Supervision and Decision Interfaces: experiment archive"
+message: "If you use these experiments, please cite the accompanying paper and this archive."
+type: software
+license: MIT
+repository-code: "https://github.com/StanleyBo/forecast-refinement-experiments"
+authors:
+  - name: "Anonymous"

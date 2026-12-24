@@ -1,0 +1,78 @@
+{
+  "selection": "First lexicographic root then first candidate-major cell satisfying each condition; descriptive examples, no prevalence or significance inference",
+  "source_raw_sha256": "36dc34163db680957de0aa9ca403446a5070c8317b3907d62178aca9fe94fa27",
+  "cases": [
+    {
+      "description": "Accuracy improvement without value",
+      "root_id": "cleang1v1_clean_g1_test_crossing_0000",
+      "cell": 0,
+      "candidate": 0,
+      "bin": 0,
+      "D": 0.0,
+      "E": 0.2137369094803871,
+      "H": 0.0,
+      "aux_action": 0,
+      "true_cost": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "observed_sha256": "e6ead93e70e27a6d16c8fbb148c379e7394df5978bff03be014d1d056f8db393",
+      "outcome_sha256": "0d70ae26ff6ec74de3cb8b783c3684c643802da34fbd21cba7de357289c883ff"
+    },
+    {
+      "description": "Perfect repair without positive Aux value",
+      "root_id": "cleang1v1_clean_g1_test_merge_0005",
+      "cell": 4,
+      "candidate": 1,
+      "bin": 1,
+      "D": 1.0,
+      "E": 2.6017045820663744,
+      "H": 0.0,
+      "aux_action": 1,
+      "true_cost": [
+        100.73699602918194,
+        100.29519718761813,
+        0.0
+      ],
+      "observed_sha256": "efd37f181f07cd2e2ee1fd3320f81ff9e38a255455bd9b10a1623ae7d64fa457",
+      "outcome_sha256": "0a29cd9ab7b6a375e7efdd334cc0e57a99e9a98d5411be1baa122b99ee70b06a"
+    },
+    {
+      "description": "Helpful available replacement",
+      "root_id": "cleang1v1_clean_g1_test_merge_0044",
+      "cell": 1,
+      "candidate": 0,
+      "bin": 1,
+      "D": 0.0,
+      "E": 0.3789262793047803,
+      "H": 2.4485307268750347,
+      "aux_action": 0,
+      "true_cost": [
+        100.14722324053665,
+        102.59575396741168,
+        0.0
+      ],
+      "observed_sha256": "e9381323bf34b263a70b3c0a6f44f57fcad5d5e95bfce339157d8bd99d931a1d",
+      "outcome_sha256": "20c85b9b5c04af00a35fc5155a45151375ac112883d165ce6638c2775cf8ed9b"
+    },
+    {
+      "description": "Harmful available replacement",
+      "root_id": "cleang1v1_clean_g1_test_merge_0080",
+      "cell": 0,
+      "candidate": 0,
+      "bin": 0,
+      "D": 0.0,
+      "E": 0.40316931766414577,
+      "H": -0.11489734595338064,
+      "aux_action": 1,
+      "true_cost": [
+        100.40757416229283,
+        100.52247150824621,
+        101.07864439337588
+      ],
+      "observed_sha256": "c46413840da5a8ad17084aa8046a3ac69ffbaf2ce822f7caab5922750439d442",
+      "outcome_sha256": "d2e7c9deb397b0ab19d690447ed0d89c4aac716b9f7c0839ad6ba10828840c5f"
+    }
+  ]
+}

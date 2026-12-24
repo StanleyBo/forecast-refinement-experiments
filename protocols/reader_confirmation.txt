@@ -1,0 +1,14 @@
+Use only archived TRAIN for fitting. On the previously examined G3 TEST
+cohort compare three Extra Trees action heads, 96 trees and leaf size five,
+one training row per scene in each arm. Unqueried Direct uses the original x.
+The two readers both receive x and the same two selected locations; they read
+Aux or Base there. Select each training row's two locations out of fold
+(two stratified folds), using TRAIN H labels. Refit the selector on all of
+the respective training cohort for TEST. No TEST outcome enters fitting,
+position selection, or hyperparameter choice. Fix estimator seed 42111.
+Primary: full 6000-root Aux minus Base and Aux minus Direct paired regret
+with simultaneous Bonferroni intervals (97.5% per contrast, 20000 resamples).
+Sensitivity: repeat on six disjoint stratified 1000-root training cohorts,
+same test scenes and learner settings. Report all six differences and action
+change counts. These cohorts examine training-data dependence, not fresh
+evaluation scenes. Do not pool full and smaller fits as independent tests.
